@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# WortWerk local data
+.wortwerk/
+wortwerk-deck.json
+*.tsv
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
