@@ -160,6 +160,8 @@ def cmd_stats(args: argparse.Namespace, out: TextIO, input_fn: Callable[[str], s
         accuracy_text = f"{accuracy:.0%}" if accuracy is not None else "n/a"
         boxes = summary["boxes"]
         print(f"Review state: {summary['tracked']} tracked, {summary['due']} due today", file=out)
+        streak = summary["streak"]
+        print(f"  Review streak: {streak} {'day' if streak == 1 else 'days'}", file=out)
         print(
             "  Boxes: " + ", ".join(f"box {box}: {count}" for box, count in boxes.items()),
             file=out,

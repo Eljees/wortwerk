@@ -84,6 +84,9 @@ class CliTests(unittest.TestCase):
             self.assertEqual(code, 0)
             self.assertTrue(state_path.exists())
             self.assertIn("Score:", output)
+            code, output = run(["stats", "--state", str(state_path)])
+            self.assertEqual(code, 0)
+            self.assertIn("Review streak: 1 day\n", output)
 
 
 if __name__ == "__main__":
