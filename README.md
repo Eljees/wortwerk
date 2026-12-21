@@ -8,7 +8,7 @@ A small, dependency-free command-line trainer for German nouns — built for
 A1–B1 learners who want to drill the part of German that trips everyone up:
 **der, die, or das?**
 
-WortWerk ships with 76 everyday nouns (article, plural, English meaning,
+WortWerk ships with 101 everyday nouns (article, plural, English meaning,
 CEFR level, and an example sentence), quizzes you on articles and
 translations, and schedules reviews with a Leitner spaced-repetition system.
 It is handy for general A1–B1 practice and for preparing for a placement
@@ -98,11 +98,11 @@ wortwerk stats
 ```
 
 ```text
-Vocabulary: 76 words
-  A1: 24
+Vocabulary: 101 words
+  A1: 49
   A2: 26
   B1: 26
-  Articles: der 28, die 33, das 15
+  Articles: der 36, die 41, das 24
 Review state: no reviews yet — run `wortwerk review` to start.
 ```
 
