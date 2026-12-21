@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wortwerk"
+version = "0.1.0"
+description = "A small, dependency-free German vocabulary trainer with quizzes and Leitner spaced repetition."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohammad Sohail Shaik" }]
+keywords = ["german", "vocabulary", "flashcards", "spaced-repetition", "language-learning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Education",
+]
+
+[project.scripts]
+wortwerk = "wortwerk.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Sochjvmbcht/wortwerk"
+Issues = "https://github.com/Sochjvmbcht/wortwerk/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
